@@ -1,7 +1,7 @@
 
-#                *******************************************************
+#                ***********************************************************
 #                 MeKLiN Method A2 DeSTRoYeR KIT FOR WINDOWS v1.0
-#                *******************************************************
+#                ***********************************************************
 For elite PC gamers who need a boost in performance. See your computer's true power level unrestricted by under-the-hood windows apps that silently eat CPU and RAM.
 Lowers input lag in FPS games drastically, reduces cpu to zero, breaks every moving thing windows has under its hood forever.
 
